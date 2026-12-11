@@ -504,7 +504,7 @@ function showClock(){
 // never mix with real results. Uploaded as Duel.html it is the real game.
 const IS_TEST=/testduel/i.test(location.pathname);
 const LIVE_URL='https://script.google.com/macros/s/AKfycbwMNepncCvvstFDe12j5yuzuHbMz6yaDbhKcp0SSdoeW9JRt_wpHe6N-9w0ko-nDAv_/exec';
-const TEST_URL='https://script.google.com/macros/s/AKfycbyyjupR2zIXZUMDWqIUnFF3yOg-cE8aSELsKiuC0i_1fvnIlyrU0kuXdGjt-RF8s2oB/exec';
+const TEST_URL='https://script.google.com/macros/s/AKfycbyyjupR2zIXZUMDWqIUnFF3yOg-cE8aSELsKiuC0i_1fvnIlyrU0kuXdGjt-RF8s2oB/exec'; // the web app of the copied "Faceball Results TEST" spreadsheet
   //https://script.google.com/macros/s/AKfycbyMaMqxHwRqw3PTscWl_qRDTbI3agTeLdWRNAm0Jq7V_Z5CN9DIR1tnWOkdRPPSx1eU/exec'; // the web app of the copied "Faceball Results TEST" spreadsheet
 const RESULTS_URL=IS_TEST?TEST_URL:LIVE_URL;
 if(IS_TEST){ // make it obvious which version is open
